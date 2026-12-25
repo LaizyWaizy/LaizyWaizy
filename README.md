@@ -6,10 +6,9 @@ Computer Information Systems student and independent developer based in the Unit
 
 | Project | Overview | Technologies |
 | --- | --- | --- |
+| [PitWall X](https://github.com/LaizyWaizy/PitWall-X-Showcase) | Racing telemetry analysis and deterministic audio coaching; technical case study with synthetic demos and test evidence | Python, JavaScript, SVG |
 | [Auto GitHub Push](https://github.com/LaizyWaizy/Auto-Github-Push) | VS Code extension for project preparation and Git publishing workflows | JavaScript, VS Code, Electron |
 | [Finance Tracker](https://github.com/LaizyWaizy/finance-tracker) | Personal budgeting, earnings analytics and work planning | JavaScript, HTML, CSS, Firebase |
-| [Rocket League Team Manager](https://github.com/LaizyWaizy/rocket-league-dashboard) | Roster, match records and standings dashboard | JavaScript, HTML, CSS, JSON |
-| [Cinematic](https://github.com/LaizyWaizy/SpinTheWheel) | Interactive movie and TV watch picker with optional AI integrations | Python, JavaScript, HTML, CSS |
 
 These are personal development projects, not commercial client engagements.
 

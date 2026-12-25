@@ -6,6 +6,7 @@ Computer Information Systems student and independent developer based in the Unit
 
 | Project | Overview | Technologies |
 | --- | --- | --- |
+| [Finance Agent](https://github.com/LaizyWaizy/Finance-Agent-Showcase) | Security-focused personal finance application; encrypted vault, passkeys, threat modeling and testing case study | Python, JavaScript |
 | [PitWall X](https://github.com/LaizyWaizy/PitWall-X-Showcase) | Racing telemetry analysis and deterministic audio coaching; technical case study with synthetic demos and test evidence | Python, JavaScript, SVG |
 | [Auto GitHub Push](https://github.com/LaizyWaizy/Auto-Github-Push) | VS Code extension for project preparation and Git publishing workflows | JavaScript, VS Code, Electron |
 | [Finance Tracker](https://github.com/LaizyWaizy/finance-tracker) | Personal budgeting, earnings analytics and work planning | JavaScript, HTML, CSS, Firebase |

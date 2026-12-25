@@ -6,6 +6,7 @@ Computer Information Systems student and independent developer based in the Unit
 
 | Project | Overview | Technologies |
 | --- | --- | --- |
+| [SYNAPSE](https://github.com/LaizyWaizy/SYNAPSE-Showcase) | Experimental multi-agent engineering orchestration, governance and evidence-backed planning delivery | Python, AI orchestration |
 | [CircuitLM](https://github.com/LaizyWaizy/CircuitLM-Showcase) | Experimental circuit design automation, KiCad integration, PCB generation and validation benchmarks | Python, KiCad |
 | [Finance Agent](https://github.com/LaizyWaizy/Finance-Agent-Showcase) | Security-focused personal finance application; encrypted vault, passkeys, threat modeling and testing case study | Python, JavaScript |
 | [PitWall X](https://github.com/LaizyWaizy/PitWall-X-Showcase) | Racing telemetry analysis and deterministic audio coaching; technical case study with synthetic demos and test evidence | Python, JavaScript, SVG |
@@ -18,7 +19,7 @@ These are personal development projects, not commercial client engagements.
 
 I'm developing a multi-agent AI engineering system that coordinates structured task execution, independent review, regression testing, resource budgets and evidence-backed delivery.
 
-The system is under active development and qualification. Its source code is private.
+The system is under active development and qualification. Its source code is private. [Read the technical case study](https://github.com/LaizyWaizy/SYNAPSE-Showcase), including measured results and limitations.
 
 ## Freelance services
 

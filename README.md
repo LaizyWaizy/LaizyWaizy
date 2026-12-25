@@ -1,16 +1,40 @@
-## Hi there 👋
+# Hi, I'm Jonathan 👋
 
-<!--
-**LaizyWaizy/LaizyWaizy** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Computer Information Systems student and independent developer based in the United States. I focus on practical software troubleshooting, automation, and AI-assisted engineering.
 
-Here are some ideas to get you started:
+## Featured projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Project | Overview | Technologies |
+| --- | --- | --- |
+| [Auto GitHub Push](https://github.com/LaizyWaizy/Auto-Github-Push) | VS Code extension for project preparation and Git publishing workflows | JavaScript, VS Code, Electron |
+| [Finance Tracker](https://github.com/LaizyWaizy/finance-tracker) | Personal budgeting, earnings analytics and work planning | JavaScript, HTML, CSS, Firebase |
+| [Rocket League Team Manager](https://github.com/LaizyWaizy/rocket-league-dashboard) | Roster, match records and standings dashboard | JavaScript, HTML, CSS, JSON |
+| [Cinematic](https://github.com/LaizyWaizy/SpinTheWheel) | Interactive movie and TV watch picker with optional AI integrations | Python, JavaScript, HTML, CSS |
+
+These are personal development projects, not commercial client engagements.
+
+## Current project: SYNAPSE
+
+I'm developing a multi-agent AI engineering system that coordinates structured task execution, independent review, regression testing, resource budgets and evidence-backed delivery.
+
+The system is under active development and qualification. Its source code is private.
+
+## Freelance services
+
+- Python script troubleshooting and small automation tasks
+- AI-generated code debugging
+- Dependency and installation troubleshooting
+- Software testing and root-cause analysis
+- API and database troubleshooting
+
+**Rate:** $25/hour, with fixed-price quotes available for clearly scoped tasks.
+
+## How I work
+
+I use AI-assisted development transparently, with human oversight and testing. My goal is to understand the problem, make targeted changes, and provide clear documentation of what was changed and how it was checked.
+
+## Technical interests
+
+Python · JavaScript · PHP · SQL · HTML/CSS · Git · Linux · Software testing · AI orchestration
+
+Open to small freelance projects, technical collaborations and entry-level technology opportunities.
